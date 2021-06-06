@@ -13,4 +13,4 @@
    * Provider ( Service ) : Controller를 통해 입력된 값을 통해 실질적인 동작을 수행
    * Module : Controller와 Provider를 묶어주고, 외부의 Module을 받아오거나(Import) 내보냄(Export)
       * Import, Export는 Instance단위로 동작한다. ( Singleton )
-      * @Global()을 통해 전역적으로 사용되는 Module에 대하여 정의할 수 있다.
+      * @Global()을 통해 전역적으로 사용되는 Module에 대하여 정의할 수 있다. ( 가능한 지양할 것, Interface_Segregation ? )
